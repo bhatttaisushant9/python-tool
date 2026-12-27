@@ -1,6 +1,4 @@
-pyTelegramBotAPI
-flask
+Flask
 requests
-pycryptodome
-brotli
-urllib3
+gunicorn
+psycopg[binary]
