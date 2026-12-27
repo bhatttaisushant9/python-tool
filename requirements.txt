@@ -1,0 +1,5 @@
+your-repo/
+  bot.py
+  requirements.txt
+  cpm1_core.py
+  ...
